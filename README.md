@@ -27,27 +27,27 @@ Enthusiastic and detail-oriented Data Science Intern with a strong foundation in
 
 ## ✨ My Projects
 
-### Customer Churn Prediction
-- **Description:** Developed a classification model (Logistic Regression & Random Forest) to predict customer churn.
-- **Key Achievements/Features:** Achieved 85% accuracy through feature engineering on customer usage and support data.
-- **Tech Stack:** Python, Scikit-learn, Pandas, Seaborn, Flask (for demo deployment)
-- **Status:** Completed
+##AI Sales Automation Agent
+- **Description: Built an AI-powered Telegram bot that automates customer queries and generates intelligent responses using LLM APIs.
+- **Key Achievements/Features: Developed end-to-end workflow with real-time response generation, dynamic quote calculation, and database logging of user interactions.
+- **Tech Stack: Python, FastAPI, OpenAI/Claude API, python-telegram-bot, SQLite
+- **Status: Completed 🚀
 <!-- - **[Link to Repo/Demo] (Add link if available)** -->
 
 
-### Sales Forecasting with Time Series
-- **Description:** Implemented time series forecasting using Facebook Prophet to predict future sales trends.
-- **Key Achievements/Features:** Improved forecast accuracy, supported better inventory decisions with seasonal trend analysis, and created interactive visual reports.
-- **Tech Stack:** Python, Prophet, Pandas, Plotly, Dash
-- **Status:** Completed
+## AI Health Chatbot (HealthBot)
+- **Description: Developed an AI-powered chatbot that provides basic health guidance and answers user queries using LLM APIs.
+- **Key Achievements/Features: Implemented real-time conversation handling, symptom-based response generation, and user-friendly interaction through a chat interface.
+- **Tech Stack: Python, OpenAI/Claude API, Streamlit / FastAPI, NLP
+- **Status: Completed 🚀
 <!-- - **[Link to Repo/Demo] (Add link if available)** -->
 
 
-### Festive Campaign Analysis | SQL, PowerBi, Powerpoint | Live Dashboard
-- **Description:** Analyzing the performance of festive marketing campaigns (e.g., Diwali, Holi, Christmas) by tracking key metrics like conversions, sales uplift, and customer engagement.
-- **Key Achievements/Features:** Utilized SQL for data extraction, Power BI for interactive dashboard creation, and PowerPoint for presenting insights.
-- **Tech Stack:** SQL, Power BI, PowerPoint
-- **Status:** In Progress
+## Mammography Classification System
+- **Description: Developed a deep learning-based system to classify mammography images into normal, benign, and malignant categories.
+- **Key Achievements/Features: Implemented transfer learning using pre-trained CNN models (VGG16/ResNet50) and achieved high classification performance with data augmentation and preprocessing techniques.
+- **Tech Stack: Python, TensorFlow/Keras, OpenCV, NumPy, Matplotlib
+- **Status: Completed 🚀
 <!-- - **[Link to Repo/Demo] (Add link if available)** -->
 
 
